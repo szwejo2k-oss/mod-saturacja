@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "kolory", "version": "1.0.0", "name": "Kolory",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.kolory.Kolory"] },
+  "mixins": ["kolory.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
